@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AgentGrid.Api/AgentGrid.Api.csproj" />
+    <Project Path="src/AgentGrid.Application/AgentGrid.Application.csproj" />
+    <Project Path="src/AgentGrid.Domain/AgentGrid.Domain.csproj" />
+    <Project Path="src/AgentGrid.Infrastructure/AgentGrid.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AgentGrid.UnitTests/AgentGrid.UnitTests.csproj" />
+  </Folder>
+</Solution>

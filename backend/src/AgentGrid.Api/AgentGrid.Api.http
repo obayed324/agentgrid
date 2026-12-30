@@ -1,0 +1,6 @@
+@AgentGrid.Api_HostAddress = http://localhost:5239
+
+GET {{AgentGrid.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
